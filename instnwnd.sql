@@ -8,6 +8,7 @@ GO
 /* Set DATEFORMAT so that the date strings are interpreted correctly regardless of
    the default DATEFORMAT on the server.
 */
+use Northwind	
 SET DATEFORMAT mdy
 GO
 
